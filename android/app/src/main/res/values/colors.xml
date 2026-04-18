@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launch_background_muted">#E5E5E4</color>
+    
+    <!-- Fallback for standard flutter launch_background.xml files -->
+    <color name="splash_color">#E5E5E4</color>
+</resources>
